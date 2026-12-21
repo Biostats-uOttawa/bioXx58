@@ -1,60 +1,62 @@
-date_start: "2026-01-12"
-date_read:  "2026-02-15"
+date_start: "2026-01-11"
+date_read:  "2026-02-14"
 date_thks:  "2026-04-03"
 date_final: "2026-04-15"
 
 schedule:
   - week: 1
     session: 1
-    topic: "Pas de labo"
-  - week: 1
-    session: 2
     topic: "Introduction"
   - week: 1
-    session: 3
+    session: 2
     topic: "Échantillons et populations"
-  - week: 2
-    session: 1
+  - week: 1
+    session: 3
     topic: "Pas de labo"
   - week: 2
-    session: 2
+    session: 1
     topic: "Distributions"
   - week: 2
-    session: 3
+    session: 2
     topic: "Statistiques sommaires et intervalles de confiance"
-  - week: 3
-    session: 1
+  - week: 2
+    session: 3
     topic: "[Lab 1: *intro à R et hypothèse*]{.underline}"
     reading: "[chap 1-4](https://biostats-uottawa.github.io/enfR/)"
     assessment: " "
   - week: 3
-    session: 2
+    session: 1
     topic: "Valeurs de P et test d'hypothèse"
   - week: 3
-    session: 3
+    session: 2
     topic: "Puissance statistique et inférence bayésienne"
-  - week: 4
-    session: 1
+  - week: 3
+    session: 3
     topic: "[Lab 2: *Puissance statistique*]{.underline}"
     reading: "[chap 8](https://biostats-uottawa.github.io/enfR/)"
     assessment: "Rapport 1: Hypothèses"
   - week: 4
+    session: 1
+    topic: "Corrélation et régression linéaire simple"
+  - week: 4
     session: 2
     topic: "Corrélation et régression linéaire simple"
   - week: 4
     session: 3
-    topic: "Corrélation et régression linéaire simple"
-  - week: 5
-    session: 1
     topic: "[Lab 3: *Corrélation et régression linéaire simple*]{.underline}"
     reading: "[chap 9](https://biostats-uottawa.github.io/enfR/)"
     assessment: "Rapport 2: Puissance"
+  - week: 5
+    session: 1
+    topic: "Comparaison de 2 groupes"
   - week: 5
     session: 2
     topic: "Comparaison de 2 groupes"
   - week: 5
     session: 3
-    topic: "Comparaison de 2 groupes"
+    topic: "[Lab 4: *Comparaison de 2 groupes*]{.underline}"
+    reading: "[chap 10](https://biostats-uottawa.github.io/enfR/)"
+    assessment: "Rapport 3: Régression"
 ################################################################################
 ## reading_week
   - week: 21
@@ -62,82 +64,80 @@ schedule:
 ################################################################################
   - week: 6
     session: 1
-    topic: "[Lab 4: *Comparaison de 2 groupes*]{.underline}"
-    reading: "[chap 10](https://biostats-uottawa.github.io/enfR/)"
-    assessment: "Rapport 3: Régression"
+    topic: "ANOVA simple"
   - week: 6
     session: 2
     topic: "ANOVA simple"
   - week: 6
     session: 3
-    topic: "ANOVA simple"
-  - week: 7
-    session: 1
     topic: "**Examen mi-session**"
     assessment: "en personne pendant le labo"
   - week: 7
+    session: 1
+    topic: "ANOVA multiple"
+  - week: 7
     session: 2
-    topic: "Pas de classe"
+    topic: "ANOVA multiple"
   - week: 7
     session: 3
-    topic: "ANOVA multiple"
-  - week: 8
-    session: 1
     topic: "[Lab 5: *ANOVA simple*]{.underline}"
     reading: "[chap 11](https://biostats-uottawa.github.io/enfR/)"
     assessment: "Rapport 4: Comparaison de 2 groupes"
   - week: 8
+    session: 1
+    topic: "Régression multiple"
+  - week: 8
     session: 2
-    topic: "ANOVA multiple"
+    topic: "Régression multiple"
   - week: 8
     session: 3
-    topic: "Régression multiple"
-  - week: 9
-    session: 1
     topic: "[Lab 6: *ANOVA multiple*]{.underline}"
     reading: "[chap 12](https://biostats-uottawa.github.io/enfR/)"
     assessment: "Rapport 5: ANOVA simple"
   - week: 9
-    session: 2
+    session: 1
     topic: "Régression multiple"
   - week: 9
+    session: 2
+    topic: "Modèle linéaire général"
+  - week: 9
     session: 3
-    topic: "Régression multiple"
-  - week: 10
-    session: 1
     topic: "[Lab 7: *Régression multiple*]{.underline}"
     reading: "[chap 13](https://biostats-uottawa.github.io/enfR/)"
     assessment: "Rapport 6: ANOVA multiple"
   - week: 10
-    session: 2
-    topic: "Modèle linéaire général"
-  - week: 10
-    session: 3
-    topic: "Re-échantillonage (permutations & bootstrap)"
-  - week: 11
     session: 1
-    topic: "[Lab 8: *Modèle linéaire général*]{.underline}"
-    reading: "[chap 14](https://biostats-uottawa.github.io/enfR/)"
-    assessment: "Rapport 7: Régression multiple"
-  - week: 11
+    topic: "Re-échantillonage (permutations & bootstrap)"
+  - week: 10
     session: 2
     topic: "Modèles linéaires généralisés (intro)"
+  - week: 10
+    session: 3
+    topic: "Pas de labo — Pâques"
+    assessment: "Rapport 7: Régression multiple"
+  - week: 11
+    session: 1
+    topic: "Modèles mixtes"
+  - week: 11
+    session: 2
+    topic: "Q&R"
   - week: 11
     session: 3
-    topic: "Pas de classe — Pâques"
+    topic: "[Lab 8: *Modèle linéaire général*]{.underline}"
+    reading: "[chap 14](https://biostats-uottawa.github.io/enfR/)"
   - week: 12
     session: 1
-    topic: "Pas de labo — Pâques"
+    topic: "Pas de classes"
   - week: 12
     session: 2
-    topic: "Modèles mixtes"
+    topic: "Pas de classes"
   - week: 12
     session: 3
-    topic: "Q&R"
-  - week: 13
-    session: 1
     topic: "Pas de labo"
     assessment: "Rapport 8: Modèle linéaire général"
+  - week: 13
+    session: 1
+    topic: "Pas de classes"
   - week: 31
     topic: "**Examen final**"
     assessment: "pendant la semaine d'examen"
@@ -145,7 +145,7 @@ schedule:
 team:
   - name: James Santangelo
     role: lecturer
-    consult: Lundi 1300-1400 (GNN 270)
+    consult: Mardi 1300-1400 (GNN 270)
     contact: "[email](people.qmd)"
   - name: Augustin Birot
     role: TA/AE
@@ -154,14 +154,14 @@ team:
 
 timetable:
   - class: Labos
-    day: Lundi
-    when: 1430-1720
-    where: MNT 142
+    day: Vendredi
+    when: 1230-1520
+    where: MNT 141
   - class: Lecture
     day: Mardi
     when: 1430-1550
-    where: VNR 2075
+    where: DMS 3105
   - class: Lecture
     day: Vendredi
     when: 1600-1720
-    where: VNR 5070
+    where: SMD 330
